@@ -1,6 +1,6 @@
-# Lumière Travel Agency - Premium Frontend
+# Luxury Travel Agency - Premium Frontend
 
-Lumière is a production-ready, premium, minimal, and modern travel agency website built with React, Vite, Tailwind CSS (v4), and Material UI (MUI).
+Luxury is a production-ready, premium, minimal, and modern travel agency website built with React, Vite, Tailwind CSS (v4), and Material UI (MUI).
 
 ## Features
 
